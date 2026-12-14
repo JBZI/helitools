@@ -10,7 +10,7 @@ use Symfony\Component\Routing\Attribute\Route;
 
 final class WeightController extends AbstractController
 {
-    #[Route('/', name: 'app_weight')]
+    #[Route('/weight', name: 'app_weight')]
     public function index(EntityManagerInterface $em): Response
     {
         $aircrafts = $em->getRepository(Aircraft::class)->findAll();

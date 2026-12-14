@@ -1,0 +1,35 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}Hello SecurityController!{% endblock %}
+
+{% block body %}
+
+    {% if error %}
+        <div>{{ error.messageKey|trans(error.messageData, 'security') }}</div>
+    {% endif %}
+
+    <div class="container-fluid d-flex justify-content-center p-3">
+        <div class="card bg-secondary-subtle w-90 w-md-75 w-lg-50">
+            <img src="{{ asset('img/logo/login-card.png') }}" class="card-img-top" alt="login">
+            <div class="card-body">
+                <form action="{{ path('app_login') }}" method="post" class="w-100 mx-auto mt-5">
+                    <label for="username" class="form-label">Email:</label>
+                    <input type="text" id="username" name="_username" value="{{ last_username }}" class="form-control" required autofocus>
+
+                    <label for="password" class="form-label mt-3">Password:</label>
+                    <input type="password" id="password" name="_password" class="form-control" required>
+                    
+
+                    <input type="hidden" name="_csrf_token" data-controller="csrf-protection" value="{{ csrf_token('authenticate') }}">
+
+                     <button type="submit" class="btn btn-primary w-50 mt-3 d-block mx-auto">login</button>
+                </form>
+
+                <div class="d-flex justify-content-center mt-2">
+                    <a href="/forgot_password" class="">Mot de passe oublié</a>
+                </div>
+                <p class="mt-5 fs-6 fst-italic text-center">Pas de compte?? Inscription <a href="/register">ici</a></p>
+            </div>
+        </div>
+    </div>
+{% endblock %}

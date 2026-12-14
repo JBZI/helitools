@@ -1,0 +1,77 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}Hello HomeController!{% endblock %}
+
+{% block body %}
+
+
+
+<div class="container-fluid my-4">
+    <div class="row justify-content-center g-3">
+
+        <!-- Devis de masse -->
+        <div class="col-6 col-md-4 col-lg-3 col-xl-2">
+            <a href="{{ path('app_weight') }}" class="option-link">
+                <div class="card option text-center p-3 h-100">
+                    <img src="{{ asset('img/weight.png') }}"
+                         class="card-img-top option-img"
+                         alt="Devis de masse">
+
+                    <div class="card-body p-2">
+                        <strong>Devis de masse</strong>
+                    </div>
+                </div>
+            </a>
+        </div>
+
+        <!-- Module 2 -->
+        <div class="col-6 col-md-4 col-lg-3 col-xl-2">
+            <a href="/" class="option-link">
+                <div class="card option text-center p-3 h-100">
+                    <img src="{{ asset('img/work-in-progress.jpg') }}"
+                         class="card-img-top option-img"
+                         alt="Module en développement">
+
+                    <div class="card-body p-2">
+                        <strong>Module en dev</strong>
+                    </div>
+                </div>
+            </a>
+        </div>
+
+        <!-- Module 3 -->
+        <div class="col-6 col-md-4 col-lg-3 col-xl-2">
+            <a href="/" class="option-link">
+                <div class="card option text-center p-3 h-100">
+                    <img src="{{ asset('img/work-in-progress.jpg') }}"
+                         class="card-img-top option-img"
+                         alt="Module en développement">
+
+                    <div class="card-body p-2">
+                        <strong>Module en dev</strong>
+                    </div>
+                </div>
+            </a>
+        </div>
+
+        <!-- Module 4 -->
+        <div class="col-6 col-md-4 col-lg-3 col-xl-2">
+            <a href="/" class="option-link">
+                <div class="card option text-center p-3 h-100">
+                    <img src="{{ asset('img/work-in-progress.jpg') }}"
+                         class="card-img-top option-img"
+                         alt="Module en développement">
+
+                    <div class="card-body p-2">
+                        <strong>Module en dev</strong>
+                    </div>
+                </div>
+            </a>
+        </div>
+
+    </div>
+</div>
+
+
+
+{% endblock %}
