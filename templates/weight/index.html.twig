@@ -7,15 +7,20 @@
 <div class=" border border-danger bg-dark-subtle rounded-5 p-2 ">
 
     {# selection aircraft #}
-    <div>
-        <select class="form-select w-auto mx-auto" aria-label="Default select example" id="aircraft">
-            {% for aircraft in aircrafts %}
+    <div class="d-flex justify-content-center">
+        <div class="d-flex align-items-center gap-2">
+            <img src="{{ asset('img/ec135.png') }}" alt="Hélicoptère" class="img-fluid" style="width: 100px;">
+            <select class="form-select w-auto mx-auto" aria-label="Default select example" id="aircraft">
+                {% for aircraft in aircrafts %}
                 <option value="{{ aircraft.emptyWeigth}}"
                     {% if aircraft.immatriculation == 'FMJDM' %}selected{% endif %}>
                     {{ aircraft.immatriculation }}
                 </option>
-            {% endfor %}
-        </select>
+                {% endfor %}
+            </select>
+        </div>
+    </div>
+    <div>
         <p class="mt-2 text-center">
             Masse à vide (sans nourisses): <span id="aircraftWeight"></span> Kg 
         </p>
