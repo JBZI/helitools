@@ -1,0 +1,172 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}Hello WeightController!{% endblock %}
+
+{% block body %}
+<div class="container-fluid m-1 d-flex min-vh-100 justify-content-center align-items-center">
+<div class=" border border-danger bg-dark-subtle rounded-5 p-2 ">
+
+    {# selection aircraft #}
+    <div>
+        <select class="form-select w-auto mx-auto" aria-label="Default select example" id="aircraft">
+            {% for aircraft in aircrafts %}
+                <option value="{{ aircraft.emptyWeigth}}"
+                    {% if aircraft.immatriculation == 'FMJDM' %}selected{% endif %}>
+                    {{ aircraft.immatriculation }}
+                </option>
+            {% endfor %}
+        </select>
+        <p class="mt-2 text-center">
+            Masse à vide (sans nourisses): <span id="aircraftWeight"></span> Kg 
+        </p>
+    </div>
+
+    {# POB #}
+    <div class="m-3 p-2 text-center border rounded-5 border-danger">
+        <span>Nombre de personnes à bord <span class="fst-italic">(90 kg/PAX)</span></span>
+
+        <div class="d-flex justify-content-center gap-2 mt-2">
+            <button class="btn btn-outline-primary pob-btn" data-value="90">1</button>
+            <button class="btn btn-outline-primary pob-btn active" data-value="180">2</button>
+            <button class="btn btn-outline-primary pob-btn" data-value="270">3</button>
+            <button class="btn btn-outline-primary pob-btn" data-value="360">4</button>
+            <button class="btn btn-outline-primary pob-btn" data-value="450">5</button>
+            <button class="btn btn-outline-primary pob-btn" data-value="540">6</button>
+        </div>
+    </div>
+
+    {# Optionnels #}
+    <div class="m-3 p-2 row g-3 d-flex justify-content-center border rounded-5 border-danger">
+        <span class="text-center">Optionnels</span>
+
+        {# treuil #}
+        <div class="col-4 col-md-2">
+            <div class="card option text-center p-3 bg-dark-subtle h-100" data-weight="62" id="treuil">
+                <img src="{{ asset('img/treuil.png') }}" class="card-img-top option-img" alt="treuil">
+                <div class="card-body p-1">
+                    <strong>Treuil</strong>
+                </div>
+            </div>
+        </div>
+
+        {# camera #}
+        <div class="col-4 col-md-2">
+            <div class="card option text-center p-3 bg-dark-subtle h-100" data-weight="46" id="camera">
+                <img src="{{ asset('img/camera.png') }}" class="card-img-top option-img" alt="camera">
+                <div class="card-body p-1">
+                    <strong>Camera</strong>
+                </div>
+            </div>
+        </div>
+
+        {# pupitre #}
+        <div class="col-4 col-md-2">
+            <div class="card option text-center p-3 bg-dark-subtle h-100" data-weight="56" id="pupitre">
+                <img src="{{ asset('img/pupitre.png') }}" class="card-img-top option-img" alt="pupitre">
+                <div class="card-body p-1">
+                    <strong>pupitre</strong>
+                </div>
+            </div>
+        </div>
+
+        {# potence #}
+        <div class="col-4 col-md-2">
+            <div class="card option text-center p-3 bg-dark-subtle h-100" data-weight="13" id="potence">
+                <img src="{{ asset('img/potence.png') }}" class="card-img-top option-img" alt="potence">
+                <div class="card-body p-1">
+                    <strong>potence</strong>
+                </div>
+            </div>
+        </div>
+
+        {# SX 16 #}
+        <div class="col-4 col-md-2">
+            <div class="card option text-center p-3 bg-dark-subtle h-100" data-weight="40" id="sx16">
+                <img src="{{ asset('img/sx16.png') }}" class="card-img-top option-img" alt="sx16">
+                <div class="card-body p-1">
+                    <strong>SX 16</strong>
+                </div>
+            </div>
+        </div>
+
+        {# flotta #}
+        <div class="col-4 col-md-2">
+            <div class="card option text-center p-3 bg-dark-subtle h-100" data-weight="50" id="flotta">
+                <img src="{{ asset('img/flotta.png') }}" class="card-img-top option-img" alt="flotta">
+                <div class="card-body p-1">
+                    <strong>Flotta</strong>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    {# Sieges #}
+    <div class="m-3 p-2 row g-3 d-flex justify-content-center border rounded-5 border-danger">
+        <span class="text-center">Sieges</span>
+
+        {# Sieges1 #}
+        <div class="col-4 col-md-2">
+            <div class="card option text-center p-3 bg-dark-subtle h-100" data-weight="11" id="siege1">
+                <img src="{{ asset('img/siege.png') }}" class="card-img-top option-img" alt="siege1">
+                <div class="card-body p-1">
+                    <strong>Siege</strong>
+                </div>
+            </div>
+        </div>
+
+        {# Sieges2 #}
+        <div class="col-4 col-md-2">
+            <div class="card option text-center p-3 bg-dark-subtle h-100" data-weight="11" id="siege2">
+                <img src="{{ asset('img/siege.png') }}" class="card-img-top option-img" alt="siege2">
+                <div class="card-body p-1">
+                    <strong>Siege</strong>
+                </div>
+            </div>
+        </div>
+
+        {# Sieges3 #}
+        <div class="col-4 col-md-2">
+            <div class="card option text-center p-3 bg-dark-subtle h-100" data-weight="11" id="siege3">
+                <img src="{{ asset('img/siege.png') }}" class="card-img-top option-img" alt="siege3">
+                <div class="card-body p-1">
+                    <strong>Siege</strong>
+                </div>
+            </div>
+        </div>
+
+        {# Sieges4 #}
+        <div class="col-4 col-md-2">
+            <div class="card option text-center p-3 bg-dark-subtle h-100" data-weight="11" id="siege4">
+                <img src="{{ asset('img/siege.png') }}" class="card-img-top option-img" alt="siege4">
+                <div class="card-body p-1">
+                    <strong>Siege</strong>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    {# carburant #}
+    <div class="m-3 p-2 row g-3 d-flex justify-content-center border rounded-5 border-danger">
+        <span class="text-center">Carburant</span>
+	    <input type="range" class="form-range" id="carburant" min="110" max="700" step="10" value="400">
+	    <output for="carburant" id="rangeCarburantValue" aria-hidden="true" class="text-center fw-bold fs-2"></output>
+    </div>
+
+    {# fret #}
+    <div class="m-3 p-2 row g-3 d-flex justify-content-center border rounded-5 border-danger">
+        <span class="text-center">Fret + divers (masses ad, plaques etc...)</span>
+	    <input type="range" class="form-range" id="fret" min="0" max="1000" step="5" value="20">
+	    <output for="fret" id="rangeFretValue" aria-hidden="true" class="text-center fw-bold fs-2"></output>
+    </div>
+
+    {# Poid total#}
+    <div>
+        <p class="mt-3 text-center">
+            Poids : <strong><span id="total"class="fs-1"></span> kg</strong>
+        </p>
+    </div>
+</div>
+</div>
+{% endblock %}

@@ -4,10 +4,9 @@ import $ from 'jquery';
 // the bootstrap module doesn't export/return anything
 import 'bootstrap';
 
-// or you can include specific pieces
-// import 'bootstrap/js/dist/tooltip.js';
-// import 'bootstrap/js/dist/popover.js';
+import { weight } from './js/weight';
 
 $(document).ready(function() {
-    $('[data-toggle="popover"]').popover();
+    //$('[data-toggle="popover"]').popover();
+    weight();
 });
