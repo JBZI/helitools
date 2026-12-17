@@ -1,0 +1,77 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}Pannes{% endblock %}
+
+{% block body %}
+<div class="container-fluid d-flex justify-content-center p-3">
+
+    <div class="warning-panel">
+
+        <!-- FIRE GAUCHE -->
+        <div class="fire-side">
+            <a href="/emergency" class="fire-button">
+                FIRE
+            </a>
+        </div>
+
+        <!-- VOYANTS -->
+        <div class="warning-lights">
+
+            <div class="light-row">
+                <a href="/emergency" class="light">
+                    LOW<br>FUEL 1
+                </a>
+
+                <div class="cross">
+                    <span></span>
+                    <span></span>
+                </div>
+
+                <a href="/emergency" class="light">
+                    ROTOR<br>RPM
+                </a>
+
+                <a href="/emergency" class="light">
+                    CHECK<br>ENG
+                </a>
+
+                <a href="/emergency" class="light">
+                    LOW<br>FUEL 2
+                </a>
+            </div>
+
+            <div class="light-row">
+                <a href="/emergency" class="light">
+                    BAT<br>TEMP
+                </a>
+
+                <a href="/emergency" class="light">
+                    BAT<br>DISCH
+                </a>
+
+                <a href="/emergency" class="light">
+                    XMSN<br>OIL P
+                </a>
+
+                <a href="/emergency" class="light">
+                    AP<br>A. TRIM
+                </a>
+
+                <a href="/emergency" class="light">
+                    CARGO<br>SMOKE
+                </a>
+            </div>
+
+        </div>
+
+        <!-- FIRE DROIT -->
+        <div class="fire-side">
+            <a href="/emergency" class="fire-button">
+                FIRE
+            </a>
+        </div>
+
+    </div>
+</div>
+ <h1 class="text-center">EN COURS DE DÉVELOPPEMENT</h1>
+{% endblock %}

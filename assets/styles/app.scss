@@ -36,3 +36,150 @@
         white-space: nowrap;
     }
 }
+
+/* PANNEAU */
+
+.warning-panel {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    width: 100%;
+    max-width: 1200px;
+    box-sizing: border-box;
+    padding: 15px 8px;
+    background: #17100c;
+    border: 2px solid #55483d;
+    border-radius: 6px;
+    box-shadow: inset 0 0 20px #000;
+}
+
+/* VOYANTS */
+
+.warning-lights {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.light-row {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    align-items: center;
+    text-align: center;
+    gap: 2px;
+}
+
+.light {
+    display: block;
+    color: #ffb900;
+    font-family: Arial, sans-serif;
+    font-size: clamp(8px, 1.7vw, 24px);
+    font-weight: 900;
+    line-height: 1.1;
+    text-decoration: none;
+    text-shadow: 0 0 4px #ffae00,
+                 0 0 10px #ff6500;
+    cursor: pointer;
+}
+
+/* EFFET AU SURVOL */
+
+.light:hover {
+    color: #fff3a0;
+    text-shadow: 0 0 8px #ffae00,
+                 0 0 20px #ff6500;
+}
+
+/* CROIX */
+
+.cross {
+    position: relative;
+    height: 35px;
+    width: 100%;
+}
+
+.cross span {
+    position: absolute;
+    top: 50%;
+    left: 10%;
+    width: 80%;
+    height: 4px;
+    background: #ff9a19;
+    box-shadow: 0 0 8px #ff6500;
+}
+
+.cross span:first-child {
+    transform: translateY(-50%) rotate(25deg);
+}
+
+.cross span:last-child {
+    transform: translateY(-50%) rotate(-25deg);
+}
+
+/* FIRE */
+
+.fire-side {
+    flex: 0 0 55px;
+    display: flex;
+    justify-content: center;
+}
+
+.fire-button {
+    width: 100%;
+    height: 75px;
+    background: #351c12;
+    border: 2px solid #a65c31;
+    border-radius: 5px;
+    color: #ffb000;
+    font-size: 11px;
+    font-weight: bold;
+    box-shadow: inset 0 0 12px #000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+/* VERSION TELEPHONE */
+
+@media (max-width: 600px) {
+
+    .warning-panel {
+        gap: 3px;
+        padding: 8px 3px;
+    }
+
+    .fire-side {
+        flex-basis: 35px;
+    }
+
+    .fire-button {
+        height: 55px;
+        font-size: 8px;
+        padding: 2px;
+    }
+
+    .warning-lights {
+        gap: 16px;
+    }
+
+    .light-row {
+        gap: 0;
+    }
+
+    .light {
+        font-size: clamp(7px, 2.2vw, 12px);
+    }
+
+    .cross {
+        height: 22px;
+    }
+
+    .cross span {
+        height: 3px;
+    }
+}
