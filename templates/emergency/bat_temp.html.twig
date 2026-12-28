@@ -1,0 +1,92 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}BAT TERMP{% endblock %}
+
+{% block body %}
+<div class="container-fluid d-flex flex-column align-items-center p-3"> 
+    <div>
+        <h1 class="border border-2 border-dark text-center text-danger p-1">BAT<br>TEMP</h1>
+    </div>
+</div>
+
+<div class="container">
+    <p class="fw-bold">Condition de signalisation</p>
+    <p class="mb-0">Temperature exessive de la batterie sup à 70°C</p>
+    <p>- Le "GONG" d'alarme est activé</p>
+    <!-- <p><span class="fw-bold">NOTA</span> Normal lors du démarrage des moteurs</p> -->
+
+    <p class="fw-bold mb-0">Procédure</p>
+
+    <p class="fw-bold fs-5"><span class="d-inline-block bg-dark rounded-circle me-2" style="width: 8px; height: 8px;"></span> AU SOL</p>
+    <div class="d-flex justify-content-between bg-secondary-subtle fw-bold">
+        <p class="w-50">1. Interrupteur BAT MSTR</p>
+        <p class="w-50">- OFF</p>
+    </div>
+    <div class="d-flex justify-content-between">
+        <p class="w-50">2. Moteurs</p>
+        <p class="w-50">- Coupés</p>
+    </div>
+
+    <p class="fw-bold fs-5 mb-0"><span class="d-inline-block bg-dark rounded-circle me-2" style="width: 8px; height: 8px;"></span> EN VOL</p>
+    <p class="text-decoration-underline mb-0">- Vol monopilote</p>
+    <div class="d-flex justify-content-between bg-secondary-subtle fw-bold">
+        <p class="w-50">1. Interrupteur BAT MSTR</p>
+        <p class="w-50">- OFF</p>
+    </div>
+    <div class="d-flex justify-content-between bg-secondary-subtle fw-bold">
+        <p class="w-50">2. ATTERIRE DES QUE POSSIBLE</p>
+    </div>
+    <div class="d-flex justify-content-between">
+        <p class="w-50">3. Moteurs</p>
+        <p class="w-50">- Couper</p>
+    </div>
+    <div class="d-flex justify-content-between">
+        <p class="w-50">4. Controle visuel de la batterie</p>
+        <p class="w-50">- Effectuer</p>
+    </div>
+    <p>Si le controle visuel ne révèle aucun signe de surchauffe de la batterie</p>
+    <div class="d-flex justify-content-between">
+        <p class="w-50">5. Procédure de démarrage</p>
+        <p class="w-50">- Effectuer</p>
+    </div>
+    <div class="d-flex justify-content-between">
+        <p class="w-50">6. Interrupteur BAT MSTR</p>
+        <p class="w-50">- OFF</p>
+    </div>
+    <div class="d-flex justify-content-between">
+        <p class="w-50">7. ECOURTER LE VOL</p>
+    </div>
+
+    <p class="text-decoration-underline mb-0">- Vol bipilote</p>
+    <div class="d-flex justify-content-between bg-secondary-subtle fw-bold">
+        <p class="w-50">1. Interrupteur BAT MSTR</p>
+        <p class="w-50">- OFF</p>
+    </div>
+    <div class="d-flex justify-content-between bg-secondary-subtle fw-bold">
+        <p class="w-50">2. ATTERIRE DES QUE POSSIBLE</p>
+    </div>
+    <div class="d-flex justify-content-between">
+        <p class="w-50">3. Pilote restant sur son siège</p>
+        <p class="w-50">- "Hands on"</p>
+    </div>
+    <div class="d-flex justify-content-between">
+        <p class="w-50">4. Moteurs</p>
+        <p class="w-50">- Laisser tourner au ralenti (IDLE)</p>
+    </div>
+    <div class="d-flex justify-content-between">
+        <p class="w-50">5. Controle visuel de la batterie</p>
+        <p class="w-50">- Effectuer</p>
+    </div>
+
+    <p><span class="fw-bold">NOTA</span> Poursuivre le vol (uniquement sous VMC) si le controle visuel ne révèle aucun signe de surchauffe de la baterrie.
+     Laisser la batterie sur OFF ou débrancher la batterie.
+      Le label d'avertissement BAT DISCON s'affiche sur le CAD.</p>
+      <div class="d-flex justify-content-between">
+        <p class="w-50">6. ECOURTER LE VOL</p>
+    </div>
+
+    <p><span class="fw-bold">ATTENTION</span> CONTROLER OU REMPLACER LA BATTERIE AVANT LE PROCHAIN VOL.</p>
+
+    <a type="button" class="btn btn-primary" href="{{ path('app_emergency') }}">Retour</a>
+</div>
+{% endblock %}

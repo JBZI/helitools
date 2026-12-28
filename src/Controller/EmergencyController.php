@@ -13,4 +13,10 @@ final class EmergencyController extends AbstractController
     {
         return $this->render('emergency/index.html.twig');
     }
+
+    #[Route('/emergency/{panne}', name: 'app_emergency_panne')]
+    public function warning(string $panne): Response
+    {
+        return $this->render('emergency/' . $panne . '.html.twig');
+    }
 }

@@ -1,0 +1,34 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}BAT DISCH{% endblock %}
+
+{% block body %}
+<div class="container-fluid d-flex flex-column align-items-center p-3"> 
+    <div>
+        <h1 class="border border-2 border-dark text-center text-danger p-1">BAT<br>DISCH</h1>
+    </div>
+</div>
+
+<div class="container">
+    <p class="fw-bold">Condition de signalisation</p>
+    <p class="mb-0">La batterie est la seule source d'alimentation électrique</p>
+    <p>- Le "GONG" d'alarme est activé</p>
+    <p><span class="fw-bold">NOTA</span> Normal lors du démarrage des moteurs</p>
+
+    <p class="fw-bold">Procédure</p>
+    
+    <div class="d-flex justify-content-between">
+        <p class="w-50">1. DC VOLTS, GEN AMPS et BAT AMPS</p>
+        <p class="w-50">- Vérifier</p>
+    </div>
+    <div class="d-flex justify-content-between">
+        <p class="w-50">2. Consommation électrique</p>
+        <p class="w-50">- Réduire autant que possible</p>
+    </div>
+    <div class="d-flex justify-content-between">
+        <p class="w-50">3. ECOURTER LE VOL</p>
+    </div>
+
+    <a type="button" class="btn btn-primary" href="{{ path('app_emergency') }}">Retour</a>
+</div>
+{% endblock %}
