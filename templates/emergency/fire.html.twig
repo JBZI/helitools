@@ -1,0 +1,70 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}FIRE{% endblock %}
+
+{% block body %}
+<div class="container-fluid d-flex flex-column align-items-center p-3"> 
+    <div>
+        <h1 class="border border-2 border-dark text-center text-danger p-1">FIRE</h1>
+    </div>
+</div>
+
+<div class="container mb-1">
+    <p class="fw-bold">Condition de signalisation</p>
+    <p class="mb-0">Température excessive dans le compartiment moteur</p>
+    <p>- Le "GONG" d'alarme est activé</p>
+
+    <p class="fw-bold mb-0">Procédure</p>
+
+    <p class="fw-bold fs-5 mb-0"><span class="d-inline-block bg-dark rounded-circle me-2" style="width: 8px; height: 8px;"></span> AU SOL</p>
+    <div class="d-flex justify-content-between bg-secondary-subtle fw-bold">
+        <p class="w-50">1. bouton correspondant EMER OFF</p>
+        <p class="w-50">- Ouvrir le cache, appuyer sur le bouton et relâcher</p>
+    </div>
+    <p><span class="fw-bold">NOTA</span> Le moteur correspondant sera immediatement coupé 
+    et le voyant ACTIVE s'allumera sur le panneau EMER OFF SW 
+    et F VALVE CL s'allumera sur le CAD</p>
+    <div class="d-flex justify-content-between bg-secondary-subtle fw-bold">
+        <p class="w-50">2. Les deux interrupteurs FUEL PUMPS PRIME</p>
+        <p class="w-50">- Vérifier OFF</p>
+    </div>
+    <div class="d-flex justify-content-between bg-secondary-subtle fw-bold">
+        <p class="w-50">3. Coupure d'urgence des deux moteurs</p>
+        <p class="w-50">- Efffectuer</p>
+    </div>
+    </br>
+
+    <p class="fw-bold fs-5 mb-0"><span class="d-inline-block bg-dark rounded-circle me-2" style="width: 8px; height: 8px;"></span> EN VOL</p>
+    <div class="d-flex justify-content-between bg-secondary-subtle fw-bold">
+        <p class="w-50">1 Conditions de vol OEI</p>
+        <p class="w-50">- Etablir</p>
+    </div>
+    <div class="d-flex justify-content-between bg-secondary-subtle fw-bold">
+        <p class="w-50">2. bouton correspondant EMER OFF</p>
+        <p class="w-50">- Ouvrir le cache, appuyer sur le bouton et relâcher</p>
+    </div>
+    <p><span class="fw-bold">NOTA</span> Le moteur correspondant sera immediatement coupé 
+    et le voyant ACTIVE s'allumera sur le panneau EMER OFF SW 
+    et F VALVE CL s'allumera sur le CAD</p>
+    <div class="d-flex justify-content-between bg-secondary-subtle fw-bold">
+        <p class="w-50">3. Motteur affecté</p>
+        <p class="w-50">- Identifier</p>
+    </div>
+    <div class="d-flex justify-content-between bg-secondary-subtle fw-bold">
+        <p class="w-50">4. Coupure d'urgence d'un moteur</p>
+        <p class="w-50">- Effectuer</p>
+    </div>
+
+    <p>Si le voyant d'alarme FIRE s'éteint:</p>
+    <div class="d-flex justify-content-between bg-secondary-subtle fw-bold">
+        <p class="w-50">    5. ATTERIR DES QUE POSSIBLE</p>
+    </div>
+    <p>Si le voyant d'alarme FIRE reste allumé:</p>
+    <div class="d-flex justify-content-between bg-secondary-subtle fw-bold">
+        <p class="w-50">    5. ATTERIR IMMEDIATEMENT</p>
+    </div>
+
+    </br>
+    <a type="button" class="btn btn-primary" href="{{ path('app_emergency') }}">Retour</a>
+</div>
+{% endblock %}

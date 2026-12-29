@@ -1,0 +1,40 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}ROTOR RPM{% endblock %}
+
+{% block body %}
+<div class="container-fluid d-flex flex-column align-items-center p-3"> 
+    <div>
+        <h1 class="border border-2 border-dark text-center text-danger p-1">ROTOR<br>RPM</h1>
+    </div>
+</div>
+
+<div class="container mb-1">
+    <p class="fw-bold">Condition de signalisation</p>
+    <p class="mb-0">Nro LOW</p>
+    <p class="mb-0">- Nro 97% ou moins - voyant fixe</p>
+    <p class="mb-0">- Alarme sonore intermittante basse fréquence</p>
+    <p class="mb-0">Nro HIGH</p>
+    <p class="mb-0">- Nro 106% ou plius - voyant clognotant et GONG alarme</p>
+    <p class="mb-0">- Alarme sonore à partir de 112% - Voyant clignotant et alarme sonore continue haute fréquence</p>
+    <!-- <p><span class="fw-bold">NOTA</span> Normal lors du démarrage des moteurs</p> -->
+
+    <p class="fw-bold mb-0">Procédure</p>
+
+    <p class="fw-bold fs-5"><span class="d-inline-block bg-dark rounded-circle me-2" style="width: 8px; height: 8px;"></span> Nro LOW / Nro HIGH</p>
+    <div class="d-flex justify-content-between bg-secondary-subtle fw-bold">
+        <p class="w-50">1. Indicateur régime rotor</p>
+        <p class="w-50">- Vérifier</p>
+    </div>
+    <div class="d-flex justify-content-between bg-secondary-subtle fw-bold">
+        <p class="w-50">2. Manche collectif</p>
+        <p class="w-50">- Ajuster pour maintenir Nro dans la plage normal</p>
+    </div>
+
+    <p><span class="fw-bold">NOTA</span> Si en plus des indications ci-dessus le Nro est en dessous des 2 valeurs N2,
+     une pannes du systeme d'indication Nro peut être suspecté. Dans ce cas,
+     Maintenir le couple au dessus de 10% pour que le N2 et le regime rotor reste synchronisés.</p>
+
+    <a type="button" class="btn btn-primary" href="{{ path('app_emergency') }}">Retour</a>
+</div>
+{% endblock %}

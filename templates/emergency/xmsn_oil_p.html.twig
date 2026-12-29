@@ -1,0 +1,33 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}XMSN OIL P{% endblock %}
+
+{% block body %}
+<div class="container-fluid d-flex flex-column align-items-center p-3"> 
+    <div>
+        <h1 class="border border-2 border-dark text-center text-danger p-1">XMSN<br>OIL P</h1>
+    </div>
+</div>
+
+<div class="container mb-1">
+    <p class="fw-bold">Condition de signalisation</p>
+    <p class="mb-0">La pression de l'huile transmission XMSN est en dessous du minimum autorisé</p>
+    <p class="mb-0">- Les deux labels d'avertissement XMSN OIL P sur le CAD sont allumés</p>
+    <p>- Le GONG d'alarme est activé</p>
+    <!-- <p><span class="fw-bold">NOTA</span> Normal lors du démarrage des moteurs</p> -->
+
+    <p class="fw-bold mb-0">Procédure</p>
+
+    <div class="d-flex justify-content-between bg-secondary-subtle fw-bold">
+        <p class="w-50">ATTERIR DES QUE POSSIBLE</p>
+    </div>
+
+    <p><span class="fw-bold">NOTA</span> Reduire la puissance autan que possible. Si un attérissage immédiat ne présentant pas de risque est impossible,
+     réduire la puissance au minimum pour la poursuite du vol jusqu'à une aire d'attérrissage permettant un attérrissage
+      sans risque. L'aptitude de la BTP à fonctionner à sec a été démontrée lors d'un essai au banc
+       pour une durée dépassant 25 minutes.
+    </p>
+
+    <a type="button" class="btn btn-primary" href="{{ path('app_emergency') }}">Retour</a>
+</div>
+{% endblock %}

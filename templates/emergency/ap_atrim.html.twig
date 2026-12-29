@@ -1,0 +1,23 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}AP A.TRIM{% endblock %}
+
+{% block body %}
+<div class="container-fluid d-flex flex-column align-items-center p-3"> 
+    <div>
+        <h1 class="border border-2 border-dark text-center text-danger p-1">AP<br>A.TRIM</h1>
+    </div>
+</div>
+
+<div class="container mb-1">
+    <p class="fw-bold">Le PA est un optionnel détaillé dans la partie 9.2-48 du manuel de vol</p>
+
+    <p>Le voyant d'alarme AP A.TRIM s'affiche en même temps que retentit un coup de gong.
+     Il signale la nécéssité d'une reprise en main immédiate des commandes.
+      Celle-ci consiste pour le pilote à reprendre e nmain le manche le manche cyclique, 
+      en raison de la perte de la totalité de la fonction trim automatique. Le voyant 
+      d'alarme rouge AP A.TRIM reste allumé 10s</p>
+
+    <a type="button" class="btn btn-primary" href="{{ path('app_emergency') }}">Retour</a>
+</div>
+{% endblock %}

@@ -3,12 +3,16 @@
 {% block title %}Pannes{% endblock %}
 
 {% block body %}
+<div class="container-fluid text-center mt-2">
+    <p><span class="fw-bold">NOTA</span> Ce module n'a pas vocation à remplacer le manuel de vol qui reste la référence</p>
+</div>
+
 <div class="container-fluid d-flex justify-content-center p-3">
 
     <div class="warning-panel">
         <!-- FIRE GAUCHE -->
         <div class="fire-side">
-            <a href="/emergency" class="fire-button">
+            <a href="/emergency/fire" class="fire-button">
                 FIRE
             </a>
         </div>
@@ -16,20 +20,20 @@
         <!-- VOYANTS -->
         <div class="warning-lights">
             <div class="light-row">
-                <a href="/emergency" class="light">
+                <a href="/emergency/low_fuel" class="light">
                     LOW<br>FUEL 1
                 </a>
                 <div class="cross">
                     <span></span>
                     <span></span>
                 </div>
-                <a href="/emergency" class="light">
+                <a href="/emergency/rotor_rpm" class="light">
                     ROTOR<br>RPM
                 </a>
-                <a href="/emergency" class="light">
+                <a href="#" class="light">
                     CHECK<br>ENG
                 </a>
-                <a href="/emergency" class="light">
+                <a href="/emergency/low_fuel" class="light">
                     LOW<br>FUEL 2
                 </a>
             </div>
@@ -41,13 +45,13 @@
                 <a href="/emergency/bat_disch" class="light">
                     BAT<br>DISCH
                 </a>
-                <a href="/emergency" class="light">
+                <a href="/emergency/xmsn_oil_p" class="light">
                     XMSN<br>OIL P
                 </a>
-                <a href="/emergency" class="light">
+                <a href="/emergency/ap_atrim" class="light">
                     AP<br>A. TRIM
                 </a>
-                <a href="/emergency" class="light">
+                <a href="#" class="light">
                     CARGO<br>SMOKE
                 </a>
             </div>
@@ -55,7 +59,7 @@
 
         <!-- FIRE DROIT -->
         <div class="fire-side">
-            <a href="/emergency" class="fire-button">
+            <a href="/emergency/fire" class="fire-button">
                 FIRE
             </a>
         </div>
@@ -68,38 +72,38 @@
  <div class="row text-center d-flex justify-content-center bg-dark m-2">
     <!-- Colonne gauche -->
     <div class="col-4 d-flex flex-column">
-        <a href="/emergency" class="text-warning text-decoration-none fw-bold">ENG OIL P</a>
-        <a href="/emergency" class="text-warning text-decoration-none fw-bold">WMSN OIL P</a>
-        <a href="/emergency" class="text-warning text-decoration-none fw-bold">ENG FAIL</a>
-        <a href="/emergency" class="text-warning text-decoration-none fw-bold">FUEL PRESS</a>
-        <a href="/emergency" class="text-warning text-decoration-none fw-bold">GEN DISCON</a>
-        <a href="/emergency" class="text-warning text-decoration-none fw-bold">HYD PRESS</a>
-        <a href="/emergency" class="text-warning text-decoration-none fw-bold">PITOT HTR</a>
-        <a href="/emergency" class="text-warning text-decoration-none fw-bold">FADEC FAIL</a>
-        <a href="/emergency" class="text-warning text-decoration-none fw-bold">FLI FAIL</a>
+        <a href="#" class="text-warning text-decoration-none fw-bold">ENG OIL P</a>
+        <a href="#" class="text-warning text-decoration-none fw-bold">WMSN OIL P</a>
+        <a href="#" class="text-warning text-decoration-none fw-bold">ENG FAIL</a>
+        <a href="#" class="text-warning text-decoration-none fw-bold">FUEL PRESS</a>
+        <a href="#" class="text-warning text-decoration-none fw-bold">GEN DISCON</a>
+        <a href="#" class="text-warning text-decoration-none fw-bold">HYD PRESS</a>
+        <a href="#" class="text-warning text-decoration-none fw-bold">PITOT HTR</a>
+        <a href="#" class="text-warning text-decoration-none fw-bold">FADEC FAIL</a>
+        <a href="#" class="text-warning text-decoration-none fw-bold">FLI FAIL</a>
     </div>
     <!-- Colonne centrale -->
     <div class="col-4 d-flex flex-column border-end border-start border-primary border-2">
-        <a href="/emergency" class="text-warning text-decoration-none fw-bold">F PUMP FWD</a>
-        <a href="/emergency" class="text-warning text-decoration-none fw-bold">F PUMP AFT</a>
-        <a href="/emergency" class="text-warning text-decoration-none fw-bold">NMS</a>
-        <a href="/emergency" class="text-warning text-decoration-none fw-bold">HOR BAT</a>
-        <a href="/emergency" class="text-warning text-decoration-none fw-bold">P/R SAS</a>
-        <a href="/emergency" class="text-success text-decoration-none fw-bold">SAND FILT</a>
+        <a href="#" class="text-warning text-decoration-none fw-bold">F PUMP FWD</a>
+        <a href="#" class="text-warning text-decoration-none fw-bold">F PUMP AFT</a>
+        <a href="#" class="text-warning text-decoration-none fw-bold">NMS</a>
+        <a href="#" class="text-warning text-decoration-none fw-bold">HOR BAT</a>
+        <a href="#" class="text-warning text-decoration-none fw-bold">P/R SAS</a>
+        <a href="#" class="text-success text-decoration-none fw-bold">SAND FILT</a>
     </div>
     <!-- Colonne droite-->
     <div class="col-4 d-flex flex-column">
-        <a href="/emergency" class="text-warning text-decoration-none fw-bold">ENG OIL P</a>
-        <a href="/emergency" class="text-warning text-decoration-none fw-bold">WMSN OIL P</a>
-        <a href="/emergency" class="text-warning text-decoration-none fw-bold">ENG FAIL</a>
-        <a href="/emergency" class="text-warning text-decoration-none fw-bold">FUEL PRESS</a>
-        <a href="/emergency" class="text-warning text-decoration-none fw-bold">GEN DISCON</a>
-        <a href="/emergency" class="text-warning text-decoration-none fw-bold">HYD PRESS</a>
-        <a href="/emergency" class="text-warning text-decoration-none fw-bold">PITOT HTR</a>
-        <a href="/emergency" class="text-warning text-decoration-none fw-bold">FADEC FAIL</a>
-        <a href="/emergency" class="text-warning text-decoration-none fw-bold">FLI FAIL</a>
+        <a href="#" class="text-warning text-decoration-none fw-bold">ENG OIL P</a>
+        <a href="#" class="text-warning text-decoration-none fw-bold">WMSN OIL P</a>
+        <a href="#" class="text-warning text-decoration-none fw-bold">ENG FAIL</a>
+        <a href="#" class="text-warning text-decoration-none fw-bold">FUEL PRESS</a>
+        <a href="#" class="text-warning text-decoration-none fw-bold">GEN DISCON</a>
+        <a href="#" class="text-warning text-decoration-none fw-bold">HYD PRESS</a>
+        <a href="#" class="text-warning text-decoration-none fw-bold">PITOT HTR</a>
+        <a href="#" class="text-warning text-decoration-none fw-bold">FADEC FAIL</a>
+        <a href="#" class="text-warning text-decoration-none fw-bold">FLI FAIL</a>
     </div>
 </div>
-<h1 class="text-center mt-5">Développement du module en cours</h1>
+<h3 class="text-center mt-5">Les labels sont en cours de développement</h3>
 
 {% endblock %}

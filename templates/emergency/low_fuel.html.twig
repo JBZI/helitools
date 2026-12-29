@@ -1,0 +1,50 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}LOW FUEL{% endblock %}
+
+{% block body %}
+<div class="container-fluid d-flex flex-column align-items-center p-3"> 
+    <div>
+        <h1 class="border border-2 border-dark text-center text-danger p-1">LOW<br>FUEL 1 ou 2</h1>
+    </div>
+</div>
+
+<div class="container mb-1">
+    <p class="fw-bold">Condition de signalisation</p>
+    <p class="mb-0">- La quantité de carburant dans la nourrice correspondante est inférieur à la limite</p>
+    <p>- Le "GONG" d'alarme est activé</p>
+    <!-- <p><span class="fw-bold">NOTA</span> Normal lors du démarrage des moteurs</p> -->
+
+    <p class="fw-bold mb-0">Procédure</p>
+
+    <div class="d-flex justify-content-between">
+        <p class="w-50">1. Indication quantité carburant</p>
+        <p class="w-50">- Vérifier</p>
+    </div>
+    <p class="text-decoration-underline">Si l'indication de  carburant dans le réservoir principal est positive</p>
+    <div class="d-flex justify-content-between">
+        <p class="w-50">2. Les 2 intérrupteurs pompes de transfert</p>
+        <p class="w-50">- Vérifier ON</p>
+    </div>
+    <div class="d-flex justify-content-between">
+        <p class="w-50">3. Les 2 disjoncteurs pompes de transfert</p>
+        <p class="w-50">- Vérifier enclenchés</p>
+    </div>
+    <p class="text-decoration-underline">Si le voyant d'alarme LOW FUEL reste allumé</p>
+    <div class="d-flex justify-content-between">
+        <p class="w-50">4. Climatisation (si installée)</p>
+        <p class="w-50">- OFF</p>
+    </div>
+    <div class="d-flex justify-content-between">
+        <p class="w-50">5. Air P2</p>
+        <p class="w-50">- OFF</p>
+    </div>
+     <div class="d-flex justify-content-between bg-secondary-subtle fw-bold">
+        <p class="w-50">6. ATTERIR DANS LES 10 MINUTES</p>
+    </div>
+
+    <p><span class="fw-bold">ATTENTION DANGER</span> LE VOYANT D'ALARME LOW FUEL PREVAUT SUR L'INDICATION DE LA QUANTITE CARBURANT.</p>
+
+    <a type="button" class="btn btn-primary" href="{{ path('app_emergency') }}">Retour</a>
+</div>
+{% endblock %}
