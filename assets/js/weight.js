@@ -1,4 +1,4 @@
-export function weight(){
+document.addEventListener('DOMContentLoaded', () => {
 
     // DECLARATIONS ///////////////////////////////////////
 
@@ -106,4 +106,4 @@ export function weight(){
 
     
 
-}
+});

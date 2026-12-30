@@ -19,7 +19,7 @@ final class WeightController extends AbstractController
                 'Aircraft non trouvés'
             );
         }
-        return $this->render('weight/index.html.twig', [
+        return $this->render('weight/panelWeight.html.twig', [
             'aircrafts' => $aircrafts,
         ]);
     }

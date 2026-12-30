@@ -1,0 +1,49 @@
+
+{% extends 'base.html.twig' %}
+
+{% block title %}Calculatrice horaire{% endblock %}
+
+{% block body %}
+
+<div class="container py-5">
+
+    <div class="calculator mx-auto">
+
+        <div class="calculator-screen mb-3">
+
+            <div id="calculator-history" class="calculator-history"></div>
+            <div id="calculator-display">00:00</div>
+        </div>
+
+        <div class="calculator-keyboard">
+
+                <button class="calculator-btn btn-clear" data-value="clear">C</button>
+                <button class="calculator-btn" data-value="backspace">⌫</button>
+                <button class="calculator-btn btn-operator" data-value="/">÷</button>
+                <button class="calculator-btn btn-operator" data-value="*">×</button>
+
+                <button class="calculator-btn" data-value="7">7</button>
+                <button class="calculator-btn" data-value="8">8</button>
+                <button class="calculator-btn" data-value="9">9</button>
+                <button class="calculator-btn btn-operator" data-value="-">−</button>
+
+                <button class="calculator-btn" data-value="4">4</button>
+                <button class="calculator-btn" data-value="5">5</button>
+                <button class="calculator-btn" data-value="6">6</button>
+                <button class="calculator-btn btn-operator" data-value="+">+</button>
+
+                <button class="calculator-btn" data-value="1">1</button>
+                <button class="calculator-btn" data-value="2">2</button>
+                <button class="calculator-btn" data-value="3">3</button>
+                <button class="calculator-btn" data-value=":">:</button>
+
+                <button class="calculator-btn zero-btn" data-value="0">0</button>
+                <button class="calculator-btn btn-equal" data-value="=">=</button>
+
+        </div>
+
+    </div>
+
+</div>
+
+{% endblock %}
